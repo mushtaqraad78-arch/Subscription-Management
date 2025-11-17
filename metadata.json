@@ -1,0 +1,5 @@
+{
+  "name": "Subscriber Management Dashboard",
+  "description": "A comprehensive dashboard built with React, TypeScript, and TailwindCSS to manage user subscriptions effectively. The entire UI is in Arabic and supports RTL layout.",
+  "requestFramePermissions": []
+}
